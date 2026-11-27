@@ -47,7 +47,7 @@ Thay đổi repo thành private không thay thế quyền phân phối.
 
 Giữ các LICENSE/NOTICE đi kèm; xem THIRD_PARTY.md và licenses/. Không áp dụng một giấy phép chung lên mọi nguồn.
 
-Đây là snapshot đúng phần đã cài, không phải cam kết mọi skill chạy độc lập. Ví dụ ui-ux-pro-max hiện có hướng dẫn gọi scripts/search.py nhưng script đó không có trong thư mục nguồn đã sao lưu; cần cài đủ bộ từ nguồn gốc trước khi dùng chức năng tìm kiếm đó. Một số skill tham chiếu phần mềm, đường dẫn dự án hoặc tài liệu nằm ngoài thư mục skill; máy mới cần điều chỉnh theo môi trường.
+Đây là snapshot đúng phần đã cài, không phải cam kết mọi skill chạy độc lập. Một số skill tham chiếu phần mềm, đường dẫn dự án hoặc tài liệu nằm ngoài thư mục skill; máy mới cần điều chỉnh theo môi trường. Riêng `ui-ux-pro-max` đã được cập nhật đầy đủ `scripts/`, `data/` và `references/` từ upstream `nextlevelbuilder/ui-ux-pro-max-skill`.
 
 Không sao lưu thông tin đăng nhập, cấu hình tài khoản Codex, lịch sử chat, node_modules hay bộ nhớ đệm Python. Nội dung skill và ví dụ dự án được giữ theo bản nguồn; rà soát tự động các mẫu khóa/token phổ biến không thay thế kiểm toán bảo mật toàn diện.
 

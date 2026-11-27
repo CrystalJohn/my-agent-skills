@@ -190,5 +190,11 @@
     "source": "OthmanAdi/planning-with-files",
     "url": "https://github.com/OthmanAdi/planning-with-files.git",
     "skillPath": "skills/planning-with-files/SKILL.md"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+    "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md"
   }
 ]
