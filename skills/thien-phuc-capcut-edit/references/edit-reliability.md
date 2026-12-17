@@ -31,3 +31,30 @@ Khi công cụ chỉ trả ảnh chụp, để player chạy hết rồi chụp 
 ## Học bản người dùng sửa
 
 Khi được giao học thêm, so bản trợ lý với bản final mới nhất theo những chỗ đổi thực tế: câu chọn/bỏ, mép cắt, thời gian giữ cảnh nhám, hình chứng minh, vị trí chữ và SFX. Phân biệt điều quan sát được với suy luận về lý do. Ghi thành nguyên tắc có ngữ cảnh, không biến timestamp/thời lượng của một xe thành định mức chung. Nếu người dùng báo đã tự làm xong, ngừng sửa/render bản đó; chỉ đọc khi có yêu cầu học phù hợp.
+
+
+## Bài học Fadil và Brio tháng 11/2026
+
+Các sửa đổi dưới đây có nhật ký ở Fadil Base21 268-dọc 2, Fadil Base21 268-ngang 1 và Honda Brio RS21 328-ngang 2. Chúng hướng dẫn xử lý các lỗi đã quan sát. Chưa có xác nhận nghe trực tiếp trọn bản phối trong các lượt này.
+
+### Font và cách chia caption
+
+Dữ liệu font trong draft có thể đã đặt đúng nhưng inspector CapCut vẫn hiện System. Sau khi cài draft và mở lại, kiểm tra font thực tế. Khi gặp tình trạng này, chọn Roboto-Blk trực tiếp trong UI cho các caption liên quan, rồi kiểm tra cỡ 8, trắng, viền đen và vài câu ở đầu/giữa/cuối. Nếu tiếp tục sửa draft bằng script, lấy snapshot mới có thay đổi UI để giữ font vừa sửa.
+
+Gộp các mảnh caption ngắn bị tách giữa một cụm nghĩa, ví dụ “Xe này thì chuẩn” và “kilômét ha”. Căn mép theo mốc lời thật, giữ khoảng nghỉ có ý nghĩa và ngắt dòng sao cho tên xe, năm, số cùng đơn vị vẫn đọc liền. Với ASR nhận sai hãng hoặc thông số, nghe lại đúng mốc trước khi chốt câu.
+
+### Bố cục và hình chứng minh
+
+- Chữ mở đầu Fadil dọc từng sát mặt người dẫn. Dời lên vùng trống và chỉnh tỷ lệ vừa khung, rà cả lúc người/camera chuyển động và khi hiệu ứng chữ xuất hiện.
+- Bảng cam kết từng nhỏ và hiện ngắn. Dùng preset đã setup, tăng kích thước, ngắt dòng và điều chỉnh thời gian cho người xem đọc được. Khoảng 4,5 giây là sửa riêng của bản Fadil đó, chọn thời gian theo nội dung và lời ở bản đang dựng.
+- Fadil ngang cần rút dòng dưới preset mở đầu, dời chữ giá/nhiên liệu. Brio ngang cần dời chữ khỏi tem nhiên liệu và chừa khoảng trống quanh cản trước. Kiểm tra đồng thời headline, caption, chi tiết xe và vùng UI của nền tảng.
+- Đối chiếu odo bằng khung đồng hồ rõ số. Căn lớp chữ để người xem thấy chữ cùng hình chứng minh, kéo tới khung rõ nếu chữ kết thúc sớm. 61.330 km của Fadil và 57.626 km của Brio là dữ kiện từng xe, cần đọc lại nguồn cho project mới.
+- Sau khi cắt lời trong phạm vi anh cho phép, cập nhật mốc của cảnh nhám, title, brand, caption, nhạc và từng SFX. Rà điểm nối cùng câu trước/sau, tránh cảnh chính lóe lên giữa các cảnh phủ. Số cảnh nhám và thời lượng thành phẩm tùy nội dung thực tế.
+
+### Âm lượng và bàn giao có bằng chứng
+
+Mức +10dB là giá trị đích của clip chính. Kiểm tra inspector hoặc dữ liệu đã lưu trước khi chỉnh, tránh cộng thêm 10dB vào clip đã đúng mức. Xác nhận lại trên CapCut sau khi lưu, đồng thời rà B-roll mute, nhạc/SFX riêng và phần kết nhạc.
+
+Ưu tiên nghe trực tiếp các câu nghi vấn, điểm nối và bản phối. Khi công cụ hiện hành hỗ trợ ghi âm đầu ra hệ thống, có thể dùng để nghe CapCut, giữ nguyên âm lượng và trạng thái mute của hệ thống. Chỉ đánh dấu đã nghe sau khi thực sự nhận và nghe được âm thanh.
+
+Ghi từng lỗi quan sát, cách sửa và mốc đã kiểm tra lại vào nhật ký. Hai cụm tại khoảng 00:11 và 01:02 của Fadil dọc 2 còn chờ nghe xác minh trong lượt dựng đã ghi nhận. Giữ trạng thái chờ xác minh cho tới khi có bằng chứng mới. Khi tổng hợp các project cũ, chỉ xác nhận công việc có kết quả lưu hoặc quan sát trực tiếp; một yêu cầu che số điện thoại hay dọn bản sao trong lịch sử chưa chứng minh việc đó đã hoàn tất.

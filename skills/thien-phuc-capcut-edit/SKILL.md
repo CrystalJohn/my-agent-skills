@@ -19,8 +19,10 @@ Không đọc lại mọi tài liệu mẫu ở mỗi video. Chỉ mở tài li�
 
 - **9:16:** caption Roboto-Blk 8, trắng viền đen; sửa tên người thành **Chương**. **16:9:** không caption lời nói, giữ brand/chữ nhấn đúng mẫu project.
 - **Giữ đúng preset mở đầu/tên xe đã học.** Script không hỗ trợ composite preset thì dùng UI/adapter đúng phần đó; không xóa lớp hoặc thay chữ thường để dựng cho nhanh.
-- **Caption theo cụm nghĩa và mốc lời thật:** không chia đều số từ rồi nội suy timing làm bản hoàn thiện; ASR nghi vấn phải xác minh, không đoán câu.
-- Tiếng gốc/main **+10dB**, B-roll mute; nhạc và từng SFX riêng, còn chỉnh tiếp được.
+- **Caption theo cụm nghĩa và mốc lời thật:** không chia đều số từ rồi nội suy timing làm bản hoàn thiện; gộp các mảnh câu bị tách vụn khi vẫn khớp lời. ASR nghi vấn phải xác minh, ghi mốc còn thiếu nếu chưa xác minh được.
+- **Xác nhận font trên CapCut sau khi lưu/mở lại.** Nếu inspector hiện System, chọn lại Roboto-Blk trên UI và rà cỡ 8, màu trắng, viền đen cho toàn bộ caption.
+- **Rà dữ kiện trong mọi lớp chữ**, kể cả bên trong preset kế thừa. Tên xe, năm, odo, giá và cam kết phải khớp nguồn hiện tại. Viết năm đủ bốn chữ số khi đã xác định được, giữ số và đơn vị trong cùng dòng.
+- Tiếng gốc/main **+10dB**, B-roll mute; nhạc và từng SFX riêng, còn chỉnh tiếp được. Kiểm tra mức đang lưu trước khi chỉnh. Khi anh đã đặt +10dB, giữ mức đó; +10dB là mức đích tuyệt đối. Nếu trạng thái thực tế khác lời anh mô tả và chưa có chỉ dẫn xử lý, xác nhận một lần rồi áp dụng quyết định mới nhất.
 - **Lọc theo nhóm ý trước cắt:** khi nhiều lượt nói lại cùng ý, ưu tiên lượt cuối trọn và chuẩn; bỏ các lượt thử trước, chỉ giữ thông tin riêng cần thiết. Không chỉ xóa câu vấp mà để cùng ý lặp lại.
 - **Mỗi cảnh nhám dùng một lần trong toàn video**, tính cả hook và phần chính; đổi trim/materialID không tạo cảnh mới. Lập sổ cảnh đã dùng theo nguồn thật.
 - Chọn điểm cắt theo câu trọn, hơi nghỉ và động tác. Giữ cảnh nhám đẹp đủ ngắm, đúng ý; tránh hình chính lóe lên giữa các cảnh phủ. Không định mức số giây/cảnh hoặc kéo giãn/đóng băng để làm dài.
@@ -39,6 +41,7 @@ Không đọc lại mọi tài liệu mẫu ở mỗi video. Chỉ mở tài li�
 - Hook/điểm nối: [Forte hook](references/forte-hook-review.md); lỗi đã góp ý: [Forte dọc](references/forte-feedback-9-16.md).
 - Preset cam kết: [commitment-preset.md](references/commitment-preset.md).
 - Khi sửa dữ liệu CapCut: [capcut-projects.md](references/capcut-projects.md). Khi thao tác UI: dùng skill Computer Use hiện hành, khám phá cửa sổ thật trong phiên.
+- Khi rà font, bố cục, mức âm lượng hoặc bàn giao sau sửa, đọc mục **Bài học Fadil và Brio tháng 11/2026** trong [edit-reliability.md](references/edit-reliability.md).
 - Khi học bản final hoặc điều tra chất lượng: [edit-reliability.md](references/edit-reliability.md). Không xem bản trợ lý chưa duyệt là mẫu thẩm mỹ đã được chấp nhận.
 
 ## Đo cải thiện
